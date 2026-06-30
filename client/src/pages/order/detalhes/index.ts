@@ -1,0 +1,1 @@
+export { DetalhesPedidoPage } from "./DetalhesPedidoPage";

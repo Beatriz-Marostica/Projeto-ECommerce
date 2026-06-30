@@ -1,0 +1,357 @@
+.detalhesPedidoPage {
+  padding: 1.75rem;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* Cabeçalho */
+
+.detalhesPedidoHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detalhesPedidoTitle {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Informações principais */
+
+.detalhesPedidoInfoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.detalhesPedidoInfoItem {
+  margin: 0;
+  padding: 1rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.detalhesPedidoInfoItem .label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+  font-weight: 700;
+}
+
+.detalhesPedidoInfoItem .value {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Títulos das seções */
+
+.detalhesPedidoSectionTitle {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Box de atualização de status */
+
+.detalhesPedidoStatusBox {
+  margin: 0 0 1.75rem 0;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid #bfdbfe;
+  background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.08);
+}
+
+.detalhesPedidoStatusContent .detalhesPedidoSectionTitle {
+  margin-top: 0;
+  color: #1e3a8a;
+}
+
+.detalhesPedidoStatusHelp {
+  margin: 0 0 1rem 0;
+  color: #374151;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.detalhesPedidoStatusForm {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(260px, 1.3fr) auto;
+  align-items: end;
+  gap: 1rem;
+}
+
+.detalhesPedidoStatusField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.detalhesPedidoStatusField label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.detalhesPedidoStatusField .p-dropdown {
+  min-height: 42px;
+}
+
+.detalhesPedidoStatusField input[type="file"] {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.55rem;
+  border-radius: 0.65rem;
+  border: 1px dashed #93c5fd;
+  background: #ffffff;
+  color: #374151;
+}
+
+.detalhesPedidoStatusField input[type="file"]::file-selector-button {
+  margin-right: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.detalhesPedidoStatusField input[type="file"]::file-selector-button:hover {
+  background: #1d4ed8;
+}
+
+.detalhesPedidoStatusWarning {
+  display: block;
+  margin-top: 0.15rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.55rem;
+  background: #fffbeb;
+  color: #92400e;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  border: 1px solid #fde68a;
+}
+
+.detalhesPedidoStatusForm .p-button {
+  min-height: 42px;
+  white-space: nowrap;
+}
+
+/* Itens do pedido */
+
+.detalhesPedidoItemsTable {
+  margin-bottom: 1.75rem;
+}
+
+.detalhesPedidoItemsTable .p-datatable-wrapper,
+.detalhesPedidoDocumentsTable .p-datatable-wrapper {
+  border-radius: 0.85rem;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.detalhesPedidoItemsTable .p-datatable-thead > tr > th,
+.detalhesPedidoDocumentsTable .p-datatable-thead > tr > th {
+  background: #f8fafc;
+  color: #374151;
+  font-weight: 700;
+  padding: 0.8rem 0.85rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detalhesPedidoItemsTable .p-datatable-tbody > tr > td,
+.detalhesPedidoDocumentsTable .p-datatable-tbody > tr > td {
+  padding: 0.75rem 0.85rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+  color: #1f2937;
+}
+
+.detalhesPedidoItemsTable .p-datatable-tbody > tr:hover,
+.detalhesPedidoDocumentsTable .p-datatable-tbody > tr:hover {
+  background: #f9fafb;
+}
+
+.detalhesPedidoItemImage {
+  width: 3.25rem;
+  height: 3.25rem;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e7eb;
+  display: block;
+  background: #f9fafb;
+}
+
+/* Anexos */
+
+.detalhesPedidoDocuments {
+  margin-top: 1.75rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+}
+
+.detalhesPedidoDocumentsHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.detalhesPedidoDocumentsHeader .detalhesPedidoSectionTitle {
+  margin-bottom: 0.15rem;
+}
+
+.detalhesPedidoDocumentUploadBox {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) auto;
+  align-items: end;
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 0.85rem;
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+}
+
+.detalhesPedidoDocumentUploadField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.detalhesPedidoDocumentUploadField label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+.detalhesPedidoDocumentUploadField input[type="file"] {
+  width: 100%;
+  min-height: 42px;
+  padding: 0.55rem;
+  border-radius: 0.65rem;
+  border: 1px dashed #94a3b8;
+  background: #ffffff;
+  color: #374151;
+}
+
+.detalhesPedidoDocumentUploadField input[type="file"]::file-selector-button {
+  margin-right: 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  background: #475569;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.detalhesPedidoDocumentUploadField input[type="file"]::file-selector-button:hover {
+  background: #334155;
+}
+
+.detalhesPedidoDocumentUploadField small {
+  color: #64748b;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.detalhesPedidoDocumentName {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #111827;
+  font-weight: 600;
+}
+
+.detalhesPedidoDocumentName .pi-file-pdf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 0.5rem;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 1rem;
+}
+
+.detalhesPedidoDocumentsTable .p-button {
+  white-space: nowrap;
+}
+
+/* Endereço */
+
+.detalhesPedidoAddress {
+  margin-top: 1.75rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.detalhesPedidoAddressText {
+  margin: 0.25rem 0 0 0;
+  color: #111827;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+/* Responsivo */
+
+@media (max-width: 900px) {
+  .detalhesPedidoStatusForm,
+  .detalhesPedidoDocumentUploadBox {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+
+  .detalhesPedidoStatusForm .p-button,
+  .detalhesPedidoDocumentUploadBox .p-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .detalhesPedidoPage {
+    padding: 1rem;
+  }
+
+  .detalhesPedidoHeader {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .detalhesPedidoHeader .p-button {
+    width: 100%;
+  }
+
+  .detalhesPedidoTitle {
+    font-size: 1.25rem;
+  }
+
+  .detalhesPedidoDocuments {
+    padding: 1rem;
+  }
+}

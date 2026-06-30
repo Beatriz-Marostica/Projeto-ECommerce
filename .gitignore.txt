@@ -1,0 +1,45 @@
+# Java / Spring
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# Logs
+*.log
+logs/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Uploads do sistema
+uploads/
+server/uploads/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.development
+.env.production
+
+# Senhas/configurações locais
+application-local.properties
+application-dev.properties

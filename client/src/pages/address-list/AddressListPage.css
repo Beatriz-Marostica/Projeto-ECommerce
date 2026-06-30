@@ -1,0 +1,68 @@
+.address-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.address-header-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.address-header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.address-search-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.address-search-input {
+  padding-left: 2.25rem;
+}
+
+.address-search-wrapper .address-search-icon {
+  position: absolute;
+  top: 65%;
+  left: 14.5rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.address-header-actions .p-button {
+  margin-left: 1.5rem;
+  height: 2.5rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .address-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .address-header-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .address-search-wrapper {
+    width: 100%;
+  }
+
+  .address-search-input {
+    width: 100%;
+  }
+
+  .address-header-actions .p-button {
+    margin-left: 0;
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+}
